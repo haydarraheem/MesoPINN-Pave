@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (large files - use Zenodo for storage)
+data/raw/xfem/*.odb
+data/raw/xfem/*.sim
+data/raw/xfem/*.sta
+data/raw/ltpp/*.zip
+data/raw/ltpp/*.tar.gz
+data/processed/*.h5
+data/processed/*.pkl
+
+# Models (large files)
+models/*.pth
+models/*.pt
+models/*.ckpt
+*.pth
+*.pt
+
+# Logs
+runs/
+logs/
+*.log
+wandb/
+
+# Results
+results/
+figures/training/*.png
+figures/validation/*.png
+temp/
+tmp/
+
+# Abaqus
+*.odb
+*.sim
+*.sta
+*.msg
+*.dat
+*.prt
+*.com
+*.log
+*.mdl
+*.stt
+*.res
+*.fil
+*.inp
+
+# OS
+Thumbs.db
