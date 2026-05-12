@@ -1,0 +1,35 @@
+# Ablation Study Configuration
+# For systematic evaluation of physics constraints
+
+# Base configuration (same as full_training.yaml)
+base_config: configs/full_training.yaml
+
+# Ablation variants
+ablations:
+  - name: "no_physics"
+    description: "Pure data-driven (no physics constraints)"
+    physics:
+      lambda_meso: 0.0
+      lambda_macro: 0.0
+      lambda_thermo: 0.0
+
+  - name: "no_thermo"
+    description: "Without thermodynamic constraint"
+    physics:
+      lambda_meso: 0.1
+      lambda_macro: 0.1
+      lambda_thermo: 0.0
+
+  - name: "no_gradnorm"
+    description: "Fixed loss weights (no GradNorm)"
+    gradnorm:
+      enabled: false
+
+  - name: "no_coupling"
+    description: "Without meso-macro coupling"
+    model:
+      coupling_enabled: false
+
+  - name: "full_model"
+    description: "Complete MesoPINN-Pave (baseline)"
+    # Uses default values from base_config

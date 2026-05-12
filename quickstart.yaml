@@ -1,0 +1,48 @@
+# Quick Start Configuration
+# Minimal setup for testing on synthetic data
+
+model:
+  meso_input_dim: 5
+  meso_output_dim: 3
+  macro_input_dim: 7
+  macro_output_dim: 4
+  meso_hidden: [32, 64, 32]
+  macro_hidden: [64, 128, 64]
+  coupling_hidden: [32, 16]
+
+training:
+  batch_size: 128
+  epochs_adam: 1000
+  epochs_lbfgs: 100
+  lr_adam: 1.0e-3
+  lr_lbfgs: 1.0
+
+physics:
+  lambda_meso: 0.1
+  lambda_macro: 0.1
+  lambda_thermo: 10.0
+
+gradnorm:
+  alpha: 1.5
+  lr: 1.0e-2
+
+material:
+  E_infinity: 500.0
+  E_reference: 1000.0
+  damage_alpha: 2.5
+  cohesive_strength: 2.5
+
+data:
+  synthetic: true
+  n_samples: 1000
+  train_split: 0.8
+  val_split: 0.1
+
+logging:
+  tensorboard: true
+  log_interval: 10
+  checkpoint_interval: 100
+
+device:
+  use_cuda: true
+  gpu_id: 0
